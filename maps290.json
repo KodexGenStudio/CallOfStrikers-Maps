@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "alpha": {
+    "revision": 1,
+    "bytes": 17456904,
+    "sha256": "f41d6e81f932c59601c136fe70cc54ea4dc27eae94f2f816b97fbddd525eb929"
+  },
+  "royale": {
+    "revision": 1,
+    "bytes": 85331645,
+    "sha256": "152df7ae3c23ad897bee7215bd711b73d2718e856bae4a6258ce52a0b999c1ca"
+  }
+}
